@@ -1,0 +1,1150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rendered in Love - An Anime Romance Drama</title>
+    <meta name="description" content="Rendered in Love - An original anime romance-drama series about creativity, rivalry, and connection between two young editors.">
+    <style>
+        :root {
+  /* Primitive Color Tokens */
+  --color-white: rgba(255, 255, 255, 1);
+  --color-black: rgba(0, 0, 0, 1);
+  --color-cream-50: rgba(252, 252, 249, 1);
+  --color-cream-100: rgba(255, 255, 253, 1);
+  --color-gray-200: rgba(245, 245, 245, 1);
+  --color-gray-300: rgba(167, 169, 169, 1);
+  --color-gray-400: rgba(119, 124, 124, 1);
+  --color-slate-500: rgba(98, 108, 113, 1);
+  --color-brown-600: rgba(94, 82, 64, 1);
+  --color-charcoal-700: rgba(31, 33, 33, 1);
+  --color-charcoal-800: rgba(38, 40, 40, 1);
+  --color-slate-900: rgba(19, 52, 59, 1);
+  --color-teal-300: rgba(50, 184, 198, 1);
+  --color-teal-400: rgba(45, 166, 178, 1);
+  --color-teal-500: rgba(33, 128, 141, 1);
+  --color-teal-600: rgba(29, 116, 128, 1);
+  --color-teal-700: rgba(26, 104, 115, 1);
+  --color-teal-800: rgba(41, 150, 161, 1);
+  --color-red-400: rgba(255, 84, 89, 1);
+  --color-red-500: rgba(192, 21, 47, 1);
+  --color-orange-400: rgba(230, 129, 97, 1);
+  --color-orange-500: rgba(168, 75, 47, 1);
+
+  /* RGB versions for opacity control */
+  --color-brown-600-rgb: 94, 82, 64;
+  --color-teal-500-rgb: 33, 128, 141;
+  --color-slate-900-rgb: 19, 52, 59;
+  --color-slate-500-rgb: 98, 108, 113;
+  --color-red-500-rgb: 192, 21, 47;
+  --color-red-400-rgb: 255, 84, 89;
+  --color-orange-500-rgb: 168, 75, 47;
+  --color-orange-400-rgb: 230, 129, 97;
+
+  /* Background color tokens (Light Mode) */
+  --color-bg-1: rgba(59, 130, 246, 0.08);
+  --color-bg-2: rgba(245, 158, 11, 0.08);
+  --color-bg-3: rgba(34, 197, 94, 0.08);
+  --color-bg-4: rgba(239, 68, 68, 0.08);
+  --color-bg-5: rgba(147, 51, 234, 0.08);
+  --color-bg-6: rgba(249, 115, 22, 0.08);
+  --color-bg-7: rgba(236, 72, 153, 0.08);
+  --color-bg-8: rgba(6, 182, 212, 0.08);
+
+  /* Semantic Color Tokens (Light Mode) */
+  --color-background: var(--color-cream-50);
+  --color-surface: var(--color-cream-100);
+  --color-text: var(--color-slate-900);
+  --color-text-secondary: var(--color-slate-500);
+  --color-primary: var(--color-teal-500);
+  --color-primary-hover: var(--color-teal-600);
+  --color-primary-active: var(--color-teal-700);
+  --color-secondary: rgba(var(--color-brown-600-rgb), 0.12);
+  --color-secondary-hover: rgba(var(--color-brown-600-rgb), 0.2);
+  --color-secondary-active: rgba(var(--color-brown-600-rgb), 0.25);
+  --color-border: rgba(var(--color-brown-600-rgb), 0.2);
+  --color-btn-primary-text: var(--color-cream-50);
+  --color-card-border: rgba(var(--color-brown-600-rgb), 0.12);
+  --color-card-border-inner: rgba(var(--color-brown-600-rgb), 0.12);
+  --color-error: var(--color-red-500);
+  --color-success: var(--color-teal-500);
+  --color-warning: var(--color-orange-500);
+  --color-info: var(--color-slate-500);
+  --color-focus-ring: rgba(var(--color-teal-500-rgb), 0.4);
+  --color-select-caret: rgba(var(--color-slate-900-rgb), 0.8);
+
+  /* Common style patterns */
+  --focus-ring: 0 0 0 3px var(--color-focus-ring);
+  --focus-outline: 2px solid var(--color-primary);
+  --status-bg-opacity: 0.15;
+  --status-border-opacity: 0.25;
+
+  /* Typography */
+  --font-family-base: "FKGroteskNeue", "Geist", "Inter", -apple-system,
+    BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-family-mono: "Berkeley Mono", ui-monospace, SFMono-Regular, Menlo,
+    Monaco, Consolas, monospace;
+  --font-size-xs: 11px;
+  --font-size-sm: 12px;
+  --font-size-base: 14px;
+  --font-size-md: 14px;
+  --font-size-lg: 16px;
+  --font-size-xl: 18px;
+  --font-size-2xl: 20px;
+  --font-size-3xl: 24px;
+  --font-size-4xl: 30px;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 550;
+  --font-weight-bold: 600;
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.5;
+  --letter-spacing-tight: -0.01em;
+
+  /* Spacing */
+  --space-0: 0;
+  --space-1: 1px;
+  --space-2: 2px;
+  --space-4: 4px;
+  --space-6: 6px;
+  --space-8: 8px;
+  --space-10: 10px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-32: 32px;
+
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-base: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.02);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.02);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.04),
+    0 2px 4px -1px rgba(0, 0, 0, 0.02);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.04),
+    0 4px 6px -2px rgba(0, 0, 0, 0.02);
+  --shadow-inset-sm: inset 0 1px 0 rgba(255, 255, 255, 0.15),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.03);
+
+  /* Animation */
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+  --ease-standard: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Layout */
+  --container-sm: 640px;
+  --container-md: 768px;
+  --container-lg: 1024px;
+  --container-xl: 1280px;
+
+  /* Custom anime theme colors */
+  --anime-primary-purple: #2a1a4f;
+  --anime-dark-purple: #1a0f3f;
+  --anime-rose-pink: #ff8dc7;
+  --anime-blush-pink: #ffbce0;
+  --anime-warm-gold: #f0c674;
+  --anime-bright-gold: #ffd700;
+  --anime-dark-bg: #0e0e18;
+  --anime-light-text: #f1f1f1;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-gray-400-rgb: 119, 124, 124;
+    --color-teal-300-rgb: 50, 184, 198;
+    --color-gray-300-rgb: 167, 169, 169;
+    --color-gray-200-rgb: 245, 245, 245;
+
+    --color-bg-1: rgba(29, 78, 216, 0.15);
+    --color-bg-2: rgba(180, 83, 9, 0.15);
+    --color-bg-3: rgba(21, 128, 61, 0.15);
+    --color-bg-4: rgba(185, 28, 28, 0.15);
+    --color-bg-5: rgba(107, 33, 168, 0.15);
+    --color-bg-6: rgba(194, 65, 12, 0.15);
+    --color-bg-7: rgba(190, 24, 93, 0.15);
+    --color-bg-8: rgba(8, 145, 178, 0.15);
+
+    --color-background: var(--color-charcoal-700);
+    --color-surface: var(--color-charcoal-800);
+    --color-text: var(--color-gray-200);
+    --color-text-secondary: rgba(var(--color-gray-300-rgb), 0.7);
+    --color-primary: var(--color-teal-300);
+    --color-primary-hover: var(--color-teal-400);
+    --color-primary-active: var(--color-teal-800);
+    --color-secondary: rgba(var(--color-gray-400-rgb), 0.15);
+    --color-secondary-hover: rgba(var(--color-gray-400-rgb), 0.25);
+    --color-secondary-active: rgba(var(--color-gray-400-rgb), 0.3);
+    --color-border: rgba(var(--color-gray-400-rgb), 0.3);
+    --color-error: var(--color-red-400);
+    --color-success: var(--color-teal-300);
+    --color-warning: var(--color-orange-400);
+    --color-info: var(--color-gray-300);
+    --color-focus-ring: rgba(var(--color-teal-300-rgb), 0.4);
+    --color-btn-primary-text: var(--color-slate-900);
+    --color-card-border: rgba(var(--color-gray-400-rgb), 0.2);
+    --color-card-border-inner: rgba(var(--color-gray-400-rgb), 0.15);
+  }
+}
+
+@font-face {
+  font-family: 'FKGroteskNeue';
+  src: url('https://r2cdn.perplexity.ai/fonts/FKGroteskNeue.woff2')
+    format('woff2');
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family-base);
+    background-color: var(--anime-dark-bg);
+    color: var(--anime-light-text);
+    line-height: var(--line-height-normal);
+    overflow-x: hidden;
+    padding-top: 70px;
+}
+
+/* Navbar Styles */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(14, 14, 24, 0.85);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(255, 141, 199, 0.15);
+    padding: var(--space-16) var(--space-32);
+    z-index: 1000;
+    transition: all var(--duration-normal) var(--ease-standard);
+}
+
+.navbar-content {
+    max-width: var(--container-xl);
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-logo {
+    font-size: var(--font-size-2xl);
+    font-weight: var(--font-weight-bold);
+    color: var(--anime-rose-pink);
+    text-decoration: none;
+    letter-spacing: var(--letter-spacing-tight);
+    transition: color var(--duration-fast) var(--ease-standard);
+}
+
+.navbar-logo:hover {
+    color: var(--anime-bright-gold);
+}
+
+.navbar-links {
+    display: flex;
+    gap: var(--space-32);
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-links li {
+    margin: 0;
+}
+
+.navbar-links a {
+    color: var(--anime-light-text);
+    text-decoration: none;
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-medium);
+    transition: all var(--duration-fast) var(--ease-standard);
+    position: relative;
+}
+
+.navbar-links a::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--anime-rose-pink);
+    transition: width var(--duration-normal) var(--ease-standard);
+}
+
+.navbar-links a:hover {
+    color: var(--anime-rose-pink);
+}
+
+.navbar-links a:hover::after {
+    width: 100%;
+}
+
+.navbar-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--anime-light-text);
+    font-size: var(--font-size-2xl);
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .navbar-toggle {
+        display: block;
+    }
+    
+    .navbar-links {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: rgba(14, 14, 24, 0.98);
+        flex-direction: column;
+        padding: var(--space-24);
+        gap: var(--space-16);
+        display: none;
+        border-bottom: 1px solid rgba(255, 141, 199, 0.15);
+    }
+    
+    .navbar-links.active {
+        display: flex;
+    }
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background: linear-gradient(135deg, var(--anime-dark-purple) 0%, var(--anime-primary-purple) 50%, var(--anime-dark-bg) 100%);
+}
+
+.hero-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.hero-background img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.4;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(26, 15, 63, 0.7), rgba(42, 26, 79, 0.8));
+    z-index: 2;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 3;
+    text-align: center;
+    padding: var(--space-32);
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.hero-title {
+    font-size: clamp(2.5rem, 8vw, 5rem);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-white);
+    margin-bottom: var(--space-20);
+    text-shadow: 0 4px 20px rgba(255, 141, 199, 0.6);
+    letter-spacing: var(--letter-spacing-tight);
+}
+
+.hero-tagline {
+    font-size: clamp(1.1rem, 3vw, 1.5rem);
+    color: var(--anime-rose-pink);
+    margin-bottom: var(--space-24);
+    font-weight: var(--font-weight-medium);
+}
+
+.hero-description {
+    font-size: var(--font-size-lg);
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: var(--space-32);
+    line-height: 1.6;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.cta-buttons {
+    display: flex;
+    gap: var(--space-16);
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: var(--space-12) var(--space-32);
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-semibold);
+    border-radius: var(--radius-lg);
+    text-decoration: none;
+    transition: all var(--duration-normal) var(--ease-standard);
+    cursor: pointer;
+    border: none;
+    display: inline-block;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, var(--anime-rose-pink), var(--anime-primary-purple));
+    color: var(--color-white);
+    box-shadow: 0 4px 15px rgba(255, 141, 199, 0.4);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 141, 199, 0.6);
+}
+
+.btn-secondary {
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--color-white);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(10px);
+}
+
+.btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.2);
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+/* Section Styling */
+.section {
+    padding: 100px var(--space-32);
+    position: relative;
+}
+
+.section-dark {
+    background: linear-gradient(to bottom, var(--anime-primary-purple), var(--anime-dark-purple));
+}
+
+.section-light {
+    background: rgba(255, 141, 199, 0.05);
+}
+
+.section-title {
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: var(--font-weight-bold);
+    text-align: center;
+    margin-bottom: var(--space-32);
+    color: var(--color-text);
+    position: relative;
+    display: inline-block;
+    width: 100%;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(90deg, var(--anime-rose-pink), var(--anime-warm-gold));
+    border-radius: var(--radius-full);
+}
+
+.container {
+    max-width: var(--container-xl);
+    margin: 0 auto;
+}
+
+/* Trailer Section */
+.trailer-section {
+    background: var(--color-bg-5);
+    padding: 80px var(--space-32);
+}
+
+.trailer-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.video-wrapper {
+    position: relative;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+    border-radius: var(--radius-lg);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* Story Section */
+.story-section {
+    background: var(--anime-dark-bg);
+}
+
+.story-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    font-size: var(--font-size-lg);
+    line-height: 1.8;
+    color: var(--color-text);
+}
+
+.story-content p {
+    margin-bottom: var(--space-20);
+}
+
+.story-highlight {
+    font-size: var(--font-size-xl);
+    font-weight: var(--font-weight-bold);
+    color: var(--anime-rose-pink);
+    margin: var(--space-32) 0;
+}
+
+/* Characters Section */
+.characters-section {
+    background: linear-gradient(to bottom, var(--anime-primary-purple), var(--anime-dark-purple));
+}
+
+.characters-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--space-24);
+    margin-top: var(--space-32);
+}
+
+.character-card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: var(--radius-lg);
+    padding: var(--space-24);
+    border: 2px solid var(--color-card-border);
+    transition: all var(--duration-normal) var(--ease-standard);
+    backdrop-filter: blur(10px);
+}
+
+.character-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--anime-rose-pink);
+    box-shadow: 0 8px 25px rgba(255, 141, 199, 0.3);
+}
+
+.character-name {
+    font-size: var(--font-size-2xl);
+    font-weight: var(--font-weight-bold);
+    color: var(--anime-rose-pink);
+    margin-bottom: var(--space-8);
+}
+
+.character-title {
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-medium);
+    color: var(--anime-warm-gold);
+    margin-bottom: var(--space-12);
+    font-style: italic;
+}
+
+.character-desc {
+    font-size: var(--font-size-base);
+    color: var(--color-text-secondary);
+    line-height: 1.6;
+}
+
+/* Roadmap Section */
+.roadmap-section {
+    background: linear-gradient(135deg, rgba(42, 26, 79, 0.3), rgba(26, 15, 63, 0.3));
+    text-align: center;
+}
+
+.roadmap-intro {
+    font-size: var(--font-size-lg);
+    color: var(--anime-light-text);
+    margin-bottom: var(--space-32);
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.8;
+}
+
+.roadmap-stages {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--space-32);
+    margin: var(--space-32) 0;
+}
+
+.roadmap-stage {
+    background: rgba(255, 255, 255, 0.03);
+    border: 2px solid rgba(255, 141, 199, 0.2);
+    border-radius: var(--radius-lg);
+    padding: var(--space-32);
+    transition: all var(--duration-normal) var(--ease-standard);
+}
+
+.roadmap-stage:hover {
+    transform: translateY(-5px);
+    border-color: var(--anime-rose-pink);
+    box-shadow: 0 8px 30px rgba(255, 141, 199, 0.3);
+}
+
+.roadmap-stage-number {
+    font-size: var(--font-size-4xl);
+    font-weight: var(--font-weight-bold);
+    color: var(--anime-warm-gold);
+    margin-bottom: var(--space-16);
+}
+
+.roadmap-stage-title {
+    font-size: var(--font-size-2xl);
+    font-weight: var(--font-weight-bold);
+    color: var(--anime-rose-pink);
+    margin-bottom: var(--space-12);
+}
+
+.roadmap-stage-desc {
+    font-size: var(--font-size-base);
+    color: var(--anime-light-text);
+    line-height: 1.7;
+    margin-bottom: var(--space-16);
+}
+
+.roadmap-status {
+    display: inline-block;
+    padding: var(--space-6) var(--space-16);
+    border-radius: var(--radius-full);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-semibold);
+}
+
+.roadmap-status.in-progress {
+    background: rgba(240, 198, 116, 0.2);
+    color: var(--anime-warm-gold);
+    border: 1px solid var(--anime-warm-gold);
+}
+
+.roadmap-status.coming-soon {
+    background: rgba(255, 141, 199, 0.2);
+    color: var(--anime-rose-pink);
+    border: 1px solid var(--anime-rose-pink);
+}
+
+.roadmap-chart {
+    max-width: 800px;
+    margin: var(--space-32) auto;
+    border-radius: var(--radius-lg);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* Creator Section */
+.creator-section {
+    background: linear-gradient(135deg, var(--anime-primary-purple), var(--anime-dark-purple));
+    color: var(--color-white);
+}
+
+.creator-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.creator-name {
+    font-size: var(--font-size-3xl);
+    color: var(--anime-warm-gold);
+    margin-bottom: var(--space-16);
+}
+
+.creator-desc {
+    font-size: var(--font-size-lg);
+    line-height: 1.8;
+    margin-bottom: var(--space-24);
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.creator-quote {
+    font-style: italic;
+    font-size: var(--font-size-xl);
+    padding: var(--space-24);
+    background: rgba(255, 255, 255, 0.1);
+    border-left: 4px solid var(--anime-rose-pink);
+    border-radius: var(--radius-base);
+    margin-top: var(--space-24);
+}
+
+/* Behind Project Section */
+.behind-section {
+    background: rgba(255, 141, 199, 0.05);
+}
+
+.behind-content {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: var(--font-size-lg);
+    line-height: 1.8;
+    text-align: center;
+}
+
+/* Support Section */
+.support-section {
+    background: linear-gradient(135deg, var(--anime-primary-purple), var(--anime-rose-pink));
+    color: var(--color-white);
+    text-align: center;
+}
+
+.social-links {
+    display: flex;
+    gap: var(--space-20);
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: var(--space-32);
+}
+
+.social-link {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-8);
+    padding: var(--space-12) var(--space-24);
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: var(--radius-lg);
+    color: var(--color-white);
+    text-decoration: none;
+    font-weight: var(--font-weight-semibold);
+    transition: all var(--duration-normal) var(--ease-standard);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.social-link:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Contact Section */
+.contact-section {
+    background: var(--anime-dark-bg);
+    text-align: center;
+}
+
+.contact-email {
+    font-size: var(--font-size-xl);
+    color: var(--anime-rose-pink);
+    text-decoration: none;
+    font-weight: var(--font-weight-semibold);
+}
+
+.contact-email:hover {
+    color: var(--anime-warm-gold);
+}
+
+/* Footer */
+.footer {
+    background: #0f0f1e;
+    color: rgba(255, 255, 255, 0.7);
+    text-align: center;
+    padding: var(--space-32);
+    font-size: var(--font-size-base);
+}
+
+.footer-content {
+    max-width: var(--container-lg);
+    margin: 0 auto;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .section {
+        padding: 60px var(--space-16);
+    }
+    
+    .characters-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .social-links {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .cta-buttons {
+        flex-direction: column;
+    }
+}
+
+/* Scroll Animation */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    animation: fadeInUp 0.8s ease-out;
+}
+
+/* Heart Accent */
+.heart-accent {
+    display: inline-block;
+    color: var(--anime-rose-pink);
+    font-size: 1.2em;
+    animation: heartbeat 1.5s ease-in-out infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="navbar-content">
+            <a href="#" class="navbar-logo">Rendered in Love</a>
+            <button class="navbar-toggle" aria-label="Toggle navigation">
+                ☰
+            </button>
+            <ul class="navbar-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#story">Story</a></li>
+                <li><a href="#characters">Characters</a></li>
+                <li><a href="#roadmap">Roadmap</a></li>
+                <li><a href="#creator">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <img src="https://ppl-ai-code-interpreter-files.s3.amazonaws.com/web/direct-files/a2d6fbb428263f00a83530750917144d/d1844215-f47c-499f-86ae-1fa9f1393779/7942_upscaled_2x.jpg" alt="Rendered in Love Hero">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content fade-in">
+            <h1 class="hero-title">Rendered in Love</h1>
+            <p class="hero-tagline">What if love wasn't just felt - but rendered?</p>
+            <p class="hero-description">
+                An original romance-drama series blending creativity, rivalry, and connection
+            </p>
+            <div class="cta-buttons">
+                <a href="#trailer" class="btn btn-primary">Watch Trailer</a>
+                <a href="#story" class="btn btn-secondary">Explore Story</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trailer Section -->
+    <section id="trailer" class="trailer-section section">
+        <div class="container">
+            <h2 class="section-title">Official Trailer</h2>
+            <div class="trailer-container">
+                <div class="video-wrapper">
+                    <iframe src="https://www.youtube.com/embed/yJ6aCbZ_o3Q" 
+                            title="Rendered in Love Trailer" 
+                            allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Story Section -->
+    <section id="story" class="story-section section">
+        <div class="container">
+            <h2 class="section-title">Story</h2>
+            <div class="story-content">
+                <div class="story-highlight" style="margin-bottom: var(--space-24); margin-top: 0;">
+                    When rivalry turns into connection.
+                </div>
+                <p>
+                    In the bustling life of Kyoto High, two extraordinary students cross paths — Neo, a confident and skilled video editor known for his precision, and Aira, a creative genius whose emotions reflect in every frame she edits.
+                </p>
+                <p>
+                    When both are chosen to represent their school in a city documentary editing competition, their worlds collide. Neo believes in perfection and rules; Aira believes in feelings and freedom. Their creative clashes set off sparks — of anger, curiosity, and something more they can't yet define.
+                </p>
+                <p>
+                    As the competition takes them across the city, they uncover hidden parts of each other's lives, learning that behind every frame, there's a story waiting to be told.
+                </p>
+                <p class="story-highlight" style="font-style: italic; font-size: var(--font-size-lg); margin-top: var(--space-32);">
+                    Sometimes, the hardest edit is the one between the heart and mind.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Characters Section -->
+    <section id="characters" class="characters-section section section-dark">
+        <div class="container">
+            <h2 class="section-title" style="color: var(--color-white);">Characters</h2>
+            <div class="characters-grid">
+                <div class="character-card">
+                    <h3 class="character-name">Neo</h3>
+                    <p class="character-title">The Perfectionist</p>
+                    <p class="character-desc">
+                        A perfectionist with a calm yet competitive spirit. Neo is a master at visual precision and logical editing. Beneath his confident and composed personality lies a quiet loneliness — one that only creativity and connection can heal.
+                    </p>
+                </div>
+                <div class="character-card">
+                    <h3 class="character-name">Aira</h3>
+                    <p class="character-title">The Creative Genius</p>
+                    <p class="character-desc">
+                        A freelance creator with pure passion for storytelling. Her art overflows with emotion, and every cut she makes reflects her heart. Behind her lively smile hides fear — fear of being misunderstood and left behind. Neo becomes the first to truly see her.
+                    </p>
+                </div>
+                <div class="character-card">
+                    <h3 class="character-name">Yumi</h3>
+                    <p class="character-title">The Cheerful Friend</p>
+                    <p class="character-desc">
+                        Their cheerful classmate who loves teasing both of them and believes they're "meant to be."
+                    </p>
+                </div>
+                <div class="character-card">
+                    <h3 class="character-name">Ren</h3>
+                    <p class="character-title">The Chaotic Friend</p>
+                    <p class="character-desc">
+                        Neo's rival and close friend. He adds humor and occasional chaos to every scene.
+                    </p>
+                </div>
+                <div class="character-card">
+                    <h3 class="character-name">Teacher Hoshino</h3>
+                    <p class="character-title">The Wise Mentor</p>
+                    <p class="character-desc">
+                        Their mentor, whose calm wisdom guides them both — often with a gentle smile and cryptic advice.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Development Roadmap Section -->
+    <section id="roadmap" class="roadmap-section section">
+        <div class="container">
+            <h2 class="section-title" style="color: var(--anime-light-text);">Development Roadmap</h2>
+            <p class="roadmap-intro">
+                From imagination to screen, Rendered in Love evolves through three transformative stages
+            </p>
+            
+            <div class="roadmap-stages">
+                <div class="roadmap-stage">
+                    <div class="roadmap-stage-number">01</div>
+                    <h3 class="roadmap-stage-title">Light Novel</h3>
+                    <p class="roadmap-stage-desc">
+                        The original story begins as a beautifully written light novel, exploring the deep emotional journey of Neo and Aira
+                    </p>
+                    <span class="roadmap-status in-progress">In Progress</span>
+                </div>
+                
+                <div class="roadmap-stage">
+                    <div class="roadmap-stage-number">02</div>
+                    <h3 class="roadmap-stage-title">Webcomic</h3>
+                    <p class="roadmap-stage-desc">
+                        The story evolves into a dynamic webcomic format, bringing characters to life with stunning visuals and engaging panel-based storytelling
+                    </p>
+                    <span class="roadmap-status in-progress">In Progress</span>
+                </div>
+                
+                <div class="roadmap-stage">
+                    <div class="roadmap-stage-number">03</div>
+                    <h3 class="roadmap-stage-title">Full Anime Series</h3>
+                    <p class="roadmap-stage-desc">
+                        The ultimate adaptation - a full-fledged anime series bringing every emotion, frame, and moment to cinematic life
+                    </p>
+                    <span class="roadmap-status coming-soon">Coming Soon</span>
+                </div>
+            </div>
+            
+            <img src="https://ppl-ai-code-interpreter-files.s3.amazonaws.com/web/direct-files/54febe1998826a9c021e5ff997a7c37f/7d92ada3-e0a8-476e-95a3-e498908e41c7/b4ea1f6e.png" 
+                 alt="Rendered in Love Development Roadmap" 
+                 class="roadmap-chart">
+        </div>
+    </section>
+
+    <!-- Creator Section -->
+    <section id="creator" class="creator-section section">
+        <div class="container">
+            <h2 class="section-title" style="color: var(--color-white);">About the Creator</h2>
+            <div class="creator-content">
+                <h3 class="creator-name">Ansh</h3>
+                <p class="creator-desc">
+                    Rendered in Love is created by Ansh, a passionate student, artist, and storyteller who blends anime-inspired visuals with realistic emotions.
+                </p>
+                <div class="creator-quote">
+                    "I wanted to create something that feels real — not just a love story, but a journey that shows how art, ambition, and emotion collide in youth. Every frame in this story comes from a piece of my own experiences, my struggles, and my love for storytelling." — Ansh
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Behind the Project Section -->
+    <section id="behind" class="behind-section section">
+        <div class="container">
+            <h2 class="section-title">Behind the Project</h2>
+            <div class="behind-content">
+                <p>
+                    This project began as a simple idea — "What if love was edited like a video?"
+                </p>
+                <p>
+                    From that single thought, Rendered in Love evolved into a full-fledged universe of emotion, comedy, rivalry, and growth. Each episode is hand-drawn and written with heart, created to remind people of how beautiful and complicated young connections can be.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Support Section -->
+    <section id="support" class="support-section section">
+        <div class="container">
+            <h2 class="section-title" style="color: var(--color-white);">Join Our Community</h2>
+            <p style="font-size: var(--font-size-xl); margin-bottom: var(--space-32);">
+                Follow the updates, share your fan art, and help bring this anime-inspired dream to life.
+            </p>
+            <div class="social-links">
+                <a href="https://instagram.com/visionmation.studios" target="_blank" class="social-link">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                    Instagram
+                </a>
+                <a href="https://youtube.com/@visionmation?si=qqQPVuikRPJcqxhN" target="_blank" class="social-link">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+                        <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+                    </svg>
+                    YouTube
+                </a>
+                <a href="https://pin.it/5grjZ9We3" target="_blank" class="social-link">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <path d="M8 14s1.5 2 4 2 4-2 4-2"></path>
+                        <line x1="9" y1="9" x2="9.01" y2="9"></line>
+                        <line x1="15" y1="9" x2="15.01" y2="9"></line>
+                    </svg>
+                    Pinterest
+                </a>
+                <a href="https://www.linkedin.com/in/ansh-rajput-16149a338?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" class="social-link">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect x="2" y="9" width="4" height="12"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                    LinkedIn
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section section">
+        <div class="container">
+            <h2 class="section-title">Get in Touch</h2>
+            <p style="font-size: var(--font-size-lg); margin-bottom: var(--space-16); color: var(--anime-light-text);">
+                For collaborations, media inquiries, or project partnerships:
+            </p>
+            <a href="mailto:visionmation.org@gmail.com" class="contact-email">
+                📧 visionmation.org@gmail.com
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>
+                © 2025 Rendered in Love — Created by Ansh. All rights reserved.
+            </p>
+            <p>
+                Made with <span class="heart-accent">❤️</span>, creativity, and countless sleepless nights.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const navbarToggle = document.querySelector('.navbar-toggle');
+        const navbarLinks = document.querySelector('.navbar-links');
+        
+        if (navbarToggle) {
+            navbarToggle.addEventListener('click', function() {
+                navbarLinks.classList.toggle('active');
+            });
+        }
+        
+        // Close mobile menu when a link is clicked
+        document.querySelectorAll('.navbar-links a').forEach(link => {
+            link.addEventListener('click', function() {
+                navbarLinks.classList.remove('active');
+            });
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Intersection Observer for fade-in animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all sections
+        document.querySelectorAll('.section').forEach(section => {
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
